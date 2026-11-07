@@ -1,0 +1,68 @@
+{
+  "project": "SKULLIFT",
+  "display_name": "💀 SKULLIFT",
+  "created_date": "2026-11-07",
+  "scope": {
+    "slack": false,
+    "notion": true,
+    "github_visibility": "public",
+    "figjam": "actual template duplication required"
+  },
+  "notion": {
+    "root": "b0ea62bb32db83a1bca681d72c8530c8",
+    "url": "https://app.notion.com/p/b0ea62bb32db83a1bca681d72c8530c8",
+    "source_root": "0aaa62bb32db824f8bf881071eb171be",
+    "source_dashboard": "40fa62bb32db81c7b7f7f9a2f2cd0069",
+    "setup_notes": "411a62bb32db8100aad2e5b036a60546",
+    "icon": "💀",
+    "workspace_level": true,
+    "data_sources": {
+      "urls": "359a62bb-32db-83d4-bdce-079bab4d4582",
+      "wbs": "7efa62bb-32db-82f3-8d6a-87695b57b391",
+      "meeting_plans": "910a62bb-32db-8265-80e3-07ee1bdefc36",
+      "meeting_minutes": "27ca62bb-32db-83ec-87c7-87f62c93fc43"
+    },
+    "meeting_template": "b8da62bb32db83c1b8be0171bd0738df",
+    "stale_service_urls_cleared": true,
+    "meeting_template_slack_relation_cleared": true,
+    "automation_slack_action_verified_disabled": false,
+    "inherited_sample_wbs_rows_present": true,
+    "sample_disclaimer_added": true,
+    "root_title_verified": "SKULLIFT",
+    "workspace_level_verified": true
+  },
+  "github": {
+    "owner": "yg-gulbi",
+    "planned_repository": "SKULLIFT",
+    "visibility": "public",
+    "created": false,
+    "url": null,
+    "reason": "Available GitHub connector has no repository creation tool; gh CLI and browser session unavailable."
+  },
+  "figjam": {
+    "source": "https://www.figma.com/board/pm7tZsWyvXwvqJxl9GuKH1",
+    "actual_duplicate": false,
+    "file_key": null,
+    "url": null,
+    "reason": "Browser access host unavailable; Chrome DevTools connection refused. Do not substitute a reconstructed board."
+  },
+  "pending": [
+    "Create public GitHub repository and push local main without force",
+    "Duplicate FigJam source and register new URL",
+    "Inspect cloned meeting button/automation, remove Slack action and verify clone-only outputs",
+    "Verify saved views and template runtime in browser"
+  ],
+  "confirmed_design": {
+    "inspiration": "Headpool",
+    "custom_design": true,
+    "airframe": null,
+    "size": null,
+    "budget": null,
+    "completion_scope": null
+  },
+  "local_git": {
+    "initialized": true,
+    "default_branch": "main",
+    "remote": null
+  }
+}

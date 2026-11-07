@@ -1,0 +1,17 @@
+# credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+local.properties
+# build/cache
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+.gradle/
+.DS_Store
+# large raw measurements and exports; source CAD stays versioned
+results/raw/
