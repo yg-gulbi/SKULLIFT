@@ -29,7 +29,9 @@
     "inherited_sample_wbs_rows_present": true,
     "sample_disclaimer_added": true,
     "root_title_verified": "SKULLIFT",
-    "workspace_level_verified": true
+    "workspace_level_verified": true,
+    "initial_task": "411a62bb32db81cfa567d55bb3277d90",
+    "initial_task_owner_verified": true
   },
   "github": {
     "owner": "yg-gulbi",
@@ -63,6 +65,7 @@
   "local_git": {
     "initialized": true,
     "default_branch": "main",
-    "remote": null
+    "remote": null,
+    "initial_commit": "28eba7a"
   }
 }
