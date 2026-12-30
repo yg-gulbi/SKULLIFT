@@ -1,32 +1,43 @@
 <div align="center">
 
-# 💀 SKULLIFT
+# SKULLIFT · 헤드풀
 
-**Headpool에서 착안해, 나만의 모노콥터를 설계하는 프로젝트.**
+**단일 프로펠러 드론을 설계하고 모의시험으로 동작을 확인하는 프로젝트입니다.**
 
-<img src="assets/skullift-concept.png" width="900" alt="회전 궤적과 해골 모티프를 조합한 SKULLIFT 콘셉트 이미지">
+<kbd>진행 중</kbd>　<kbd>P12 설계 검토</kbd>　<kbd>실물 비행 미검증</kbd>
 
-<sub>프로젝트 콘셉트 이미지입니다. 기체 구조와 비행 방식은 아직 정해지지 않았습니다.</sub>
+<a href="assets/headpool-p12.png"><img src="assets/headpool-p12.png" width="520" alt="헤드풀 P12 조립 렌더. 원형 가드 안의 단일 프로펠러와 하부 외장의 결합 모습"></a>
 
-상태: 요구사항 정의 전 · 1인 개발 · 공개 GitHub 생성 대기
+<sub>헤드풀 P12 조립 렌더 · 이미지를 누르면 원본 크기로 열립니다.</sub>
 
-[시작](#quick-start) · [진행 흐름](#how-it-works) · [범위](#capabilities) · [검증](#engineering-evidence) · [문서](#reference) · [FAQ](#faq)
-
-첫 행동: [프로젝트 Notion](https://app.notion.com/p/b0ea62bb32db83a1bca681d72c8530c8)에서 원하는 동작·사용 환경·성공 기준을 정합니다.
-
-```text
-요구사항 → 구조 비교 → 계산·설계 → 단계별 검증
-```
+[진행 상황](#진행-상황) · [초기 콘셉트](#초기-콘셉트) · [프로젝트 문서](#프로젝트-문서) · [FAQ](#faq)
 
 </div>
 
-## Quick Start
+## 진행 상황
 
-1. [프로젝트 Notion](https://app.notion.com/p/b0ea62bb32db83a1bca681d72c8530c8)을 엽니다.
-2. [요구사항](docs/requirements.md)의 미정 항목을 함께 결정합니다.
-3. 구조·계산이 확정된 뒤 CAD·펌웨어·시뮬레이션을 작성합니다. 현재 실행 프로그램과 부품 선정은 없습니다.
+SKULLIFT는 헤드풀 프로젝트의 공개 저장소입니다. 현재 P12 조립 구조를 검토하고 있으며, 시뮬레이션에서 기체의 동작을 시험했습니다. 실물 비행은 아직 검증하지 않았습니다.
 
-## How It Works
+| 구분 | 상태 | 공개 범위 |
+|---|---|---|
+| 기체 설계 | P12 검토 중 | [조립 렌더 한 장](assets/headpool-p12.png) |
+| 시뮬레이션 | 모의시험 진행 | 진행 상태 |
+| 실물 비행 | 검증 전 | 실물 비행 결과 없음 |
+
+## 초기 콘셉트
+
+<img src="assets/skullift-concept.png" width="900" alt="회전 궤적과 해골 모티프를 조합한 SKULLIFT 콘셉트 이미지">
+
+처음에 정한 해골과 회전 궤적 모티프입니다. 현재 검토 중인 조립 형상은 위의 P12 렌더에서 볼 수 있습니다.
+
+## 프로젝트 문서
+
+[프로젝트 Notion](https://app.notion.com/p/b0ea62bb32db83a1bca681d72c8530c8) · [초기 요구사항](docs/requirements.md) · [결정 기록](docs/decisions.md)
+
+<details>
+<summary><b>초기 기획 문서와 작업 순서</b></summary>
+
+아래 자료는 저장소를 만들 때 작성한 기획 기록입니다. 당시 미정으로 표시된 항목은 위의 진행 상황과 작성 시점이 다릅니다.
 
 ```mermaid
 flowchart LR
@@ -34,25 +45,6 @@ flowchart LR
     B --> C["3. CAD·제어·단품 시험"]
     C --> D["4. 통합 검증과 재사용 지식"]
 ```
-
-## Capabilities
-
-| 대상 | 현재 내용 | 사용 조건 |
-| --- | --- | --- |
-| Notion | 기본 협업 페이지의 프로젝트 전용 복제본 | 미확인 회의 자동화 버튼은 설정 확인 후 사용 |
-| 설계 기록 | 요구사항·구조·계산·결정·검증 틀 | 설계값은 함께 결정 |
-| CAD·펌웨어·시뮬레이션·시험 | 작업 폴더만 준비 | 구현 없음 |
-| GitHub·FigJam | 생성/복제 대기 상태 기록 | 브라우저 연결 필요 |
-
-## Engineering Evidence
-
-| 항목 | 확인 범위 |
-| --- | --- |
-| Notion | 독립 프로젝트 페이지와 주요 DB 관계 확인 |
-| 기체 성능 | 측정값 없음. 시뮬레이션·실물 시험 미실시 |
-| 코드 품질 | 실행 코드 없음. 설계·설정 문서만 존재 |
-
-## Reference
 
 | 경로 | 관리할 내용 |
 | --- | --- |
@@ -66,11 +58,19 @@ flowchart LR
 | cad/ · firmware/ · simulation/ · tests/ | 분야별 작업 공간 |
 | project-bootstrap-state.json | 서비스 생성·연결 상태, 재개 지점 |
 
+</details>
+
 ## FAQ
 
-<details><summary>Headpool의 기구를 그대로 만드는가?</summary>
+<details><summary>조립 렌더만으로 기체가 비행하는지 알 수 있나요?</summary>
 
-시각적 발상이며 독자 설계를 목표로 합니다. 외형·실제 비행 방식·완료 범위는 미정입니다. 기체 전체가 회전하는 구조와 단일 주로터 기체 중 어느 형태인지 아직 확정하지 않았습니다.
+렌더는 설계한 부품의 배치를 보여줍니다. 모의시험과 실물 비행은 구분해서 기록합니다.
+
+</details>
+
+<details><summary>이 저장소에서 직접 시뮬레이션을 실행할 수 있나요?</summary>
+
+현재 공개 자료는 프로젝트 소개와 초기 문서입니다. CAD 원본, 실행 코드와 모의시험 기록은 별도로 관리합니다.
 
 </details>
 
