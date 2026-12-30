@@ -4,6 +4,10 @@
 
 **Headpool에서 착안해, 나만의 모노콥터를 설계하는 프로젝트.**
 
+<img src="assets/skullift-concept.png" width="900" alt="회전 궤적과 해골 모티프를 조합한 SKULLIFT 콘셉트 이미지">
+
+<sub>프로젝트 콘셉트 이미지입니다. 기체 구조와 비행 방식은 아직 정해지지 않았습니다.</sub>
+
 상태: 요구사항 정의 전 · 1인 개발 · 공개 GitHub 생성 대기
 
 [시작](#quick-start) · [진행 흐름](#how-it-works) · [범위](#capabilities) · [검증](#engineering-evidence) · [문서](#reference) · [FAQ](#faq)
